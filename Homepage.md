@@ -232,7 +232,7 @@ While this objective should not require any users’ personal data, requesting c
 By implementing this safeguard, we can show users that we respect their privacy and that they can trust us with their data.  
 To measure the effectiveness of this safeguard, we can measure the number of users who choose to opt in to data collection. If over 70% of users opt in, then our safeguard is effective at assuring our users that we will handle their data responsibly. Otherwise, we will have to revise this safeguard or how we handle users’ data.
 
-**Section 2:**
+##**Section 2:**
 2.A. Core Values 
 At Ride4U we want to be thought of as a commuting tool in the same vein as Uber or Lyft. We are an electric bike 
 renting service providing another form of transportation through the city. We are not technically a rideshare service 
@@ -257,7 +257,7 @@ Innovation
 We are always looking to push the envelope when it comes to our products. The safety and comfort of our users is our 
 top priority and we will continue to improve our e-bikes as technology improves.
 
-2.B. Motivation - 
+##2.B. Motivation - 
 The culture we are working to achieve is one that welcomes open communication and encourages creativity. 
 We listen openly to the ideas of our team members . We understand the challenges in life and accommodate 
 appropriately for our family at Ride4U. We love hearing feedback on our services as we can use that to improve. 
@@ -272,7 +272,7 @@ Our only fear as a company is missing out on an opportunity to grow.
 5. Customer Service
 6. Quality
 
-**# 3. Ethics Policy**
+**## 3. Ethics Policy**
 
 ## 3.A. Core Items
 1. Our services are open to all people without exception.   
@@ -307,3 +307,16 @@ Our only fear as a company is missing out on an opportunity to grow.
    people caused by distance. Richard Burke believed he could make the world better through bikes. We believe that Mr. Burke’s passion for his service 
    and compassion towards his consumers makes him an excellent benchmark for the ethics a company should have. As well as being the #1 E-Bike provider 
    in the U.S. his knowledge of e-bikes would be invaluable to our company.
+
+##References
+[1]	M. D. Smith, Jr., “Calhoun v. Google, LLC,” United States Court of Appeals for the Ninth Circuit, San Francisco, California, USA, Rep. No. 22- 
+        16993, 2024. https://cdn.ca9.uscourts.gov/datastore/opinions/2024/08/20/22-16993.pdf
+[2]	“Case 5:18-cv-00206,” United States District Court Northern District Of California San Jose Division, San Jose, California, USA, Rep. No. 1, 
+        2018. https://www.classaction.org/media/ferguson-et-al-v-apple-inc.pdf
+[3]	“Consent Management: Why it Matters for Your Business.” Aztek. https://www.aztekweb.com/blog/post/consent-management-why-it-matters-for-your- 
+        business/ (accessed Mar. 11, 2025).
+[4] 	Wayne Ting. (n.d.). https://boardoftrade.com/files/events/2023/lime/Wayne-Ting-bio.pdf 
+[5]     John Burke. Trek Blog | Trek Bikes. (n.d.). https://blog.trekbikes.com/en/author/john 
+        burke/#:~:text=He%27s%20been%20the%20president%20of,%2C%20live%20in%20Madison%2C%20Wisconsin 
+[6]     Inside trek - trek. Trek Bikes - The world’s best bikes and cycling gear. (n.d.). 
+        https://www.trekbikes.com/us/en_US/inside_trek/trek/#:~:text=Trek%20grew%20out%20of%20one,a%20legacy%20of%20positive%20change 
