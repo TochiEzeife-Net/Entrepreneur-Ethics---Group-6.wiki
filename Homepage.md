@@ -232,8 +232,8 @@ While this objective should not require any users’ personal data, requesting c
 By implementing this safeguard, we can show users that we respect their privacy and that they can trust us with their data.  
 To measure the effectiveness of this safeguard, we can measure the number of users who choose to opt in to data collection. If over 70% of users opt in, then our safeguard is effective at assuring our users that we will handle their data responsibly. Otherwise, we will have to revise this safeguard or how we handle users’ data.
 
-# Section 2:
-2.A. Core Values 
+# Section 2: Cultural Policies
+# 2.A. Core Values 
 At Ride4U we want to be thought of as a commuting tool in the same vein as Uber or Lyft. We are an electric bike 
 renting service providing another form of transportation through the city. We are not technically a rideshare service 
 as the bikes don’t fit more than one person. What we do provide are quality e-bikes to make your commute easier. 
@@ -257,13 +257,13 @@ Innovation
 We are always looking to push the envelope when it comes to our products. The safety and comfort of our users is our 
 top priority and we will continue to improve our e-bikes as technology improves.
 
-##2.B. Motivation - 
+## 2.B. Motivation - 
 The culture we are working to achieve is one that welcomes open communication and encourages creativity. 
 We listen openly to the ideas of our team members . We understand the challenges in life and accommodate 
 appropriately for our family at Ride4U. We love hearing feedback on our services as we can use that to improve. 
 Our only fear as a company is missing out on an opportunity to grow.
 
-2.C. Summary in 6 words or less the company's culture
+## 2.C. Summary in 6 words or less the company's culture
 "Simplifying your commute with eco-friendly e-bikes"
 1. Communication
 2. Innovation
