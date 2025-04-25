@@ -232,7 +232,7 @@ While this objective should not require any users’ personal data, requesting c
 By implementing this safeguard, we can show users that we respect their privacy and that they can trust us with their data.  
 To measure the effectiveness of this safeguard, we can measure the number of users who choose to opt in to data collection. If over 70% of users opt in, then our safeguard is effective at assuring our users that we will handle their data responsibly. Otherwise, we will have to revise this safeguard or how we handle users’ data.
 
-##**Section 2:**
+# Section 2:
 2.A. Core Values 
 At Ride4U we want to be thought of as a commuting tool in the same vein as Uber or Lyft. We are an electric bike 
 renting service providing another form of transportation through the city. We are not technically a rideshare service 
@@ -308,7 +308,7 @@ Our only fear as a company is missing out on an opportunity to grow.
    and compassion towards his consumers makes him an excellent benchmark for the ethics a company should have. As well as being the #1 E-Bike provider 
    in the U.S. his knowledge of e-bikes would be invaluable to our company.
 
-##References
+## References
 [1]	M. D. Smith, Jr., “Calhoun v. Google, LLC,” United States Court of Appeals for the Ninth Circuit, San Francisco, California, USA, Rep. No. 22- 
         16993, 2024. https://cdn.ca9.uscourts.gov/datastore/opinions/2024/08/20/22-16993.pdf
 [2]	“Case 5:18-cv-00206,” United States District Court Northern District Of California San Jose Division, San Jose, California, USA, Rep. No. 1, 
