@@ -311,12 +311,17 @@ Our only fear as a company is missing out on an opportunity to grow.
 ## References
 [1]	M. D. Smith, Jr., “Calhoun v. Google, LLC,” United States Court of Appeals for the Ninth Circuit, San Francisco, California, USA, Rep. No. 22- 
         16993, 2024. https://cdn.ca9.uscourts.gov/datastore/opinions/2024/08/20/22-16993.pdf
+
 [2]	“Case 5:18-cv-00206,” United States District Court Northern District Of California San Jose Division, San Jose, California, USA, Rep. No. 1, 
         2018. https://www.classaction.org/media/ferguson-et-al-v-apple-inc.pdf
+
 [3]	“Consent Management: Why it Matters for Your Business.” Aztek. https://www.aztekweb.com/blog/post/consent-management-why-it-matters-for-your- 
         business/ (accessed Mar. 11, 2025).
+
 [4] 	Wayne Ting. (n.d.). https://boardoftrade.com/files/events/2023/lime/Wayne-Ting-bio.pdf 
+
 [5]     John Burke. Trek Blog | Trek Bikes. (n.d.). https://blog.trekbikes.com/en/author/john 
         burke/#:~:text=He%27s%20been%20the%20president%20of,%2C%20live%20in%20Madison%2C%20Wisconsin 
+
 [6]     Inside trek - trek. Trek Bikes - The world’s best bikes and cycling gear. (n.d.). 
         https://www.trekbikes.com/us/en_US/inside_trek/trek/#:~:text=Trek%20grew%20out%20of%20one,a%20legacy%20of%20positive%20change 
