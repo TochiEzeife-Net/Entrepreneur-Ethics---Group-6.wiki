@@ -13,16 +13,19 @@ where they are located and information about the e-bikes in said stations (their
 We may also collect and store analytics data on our servers to facilitate revising our website and app for the best 
 user experience.
 
-## 1.B. Long-Term Vision Statement - write in full paragraphs not bullets a statement that addresses each of the questions below.
+## 1.B. Long-Term Vision Statement 
 1.B.1 Goals: what are the goals: 
 To provide eco-friendly electric bikes to the neighborhood. This will be done through a mobile service allowing you to rent an e-bike then pick it up from a nearby charging station.
-1.B.2 Idea Origination: where did your idea come from ( a class, a job, a need)?: 
+
+## 1.B.2 Idea Origination: where did your idea come from ( a class, a job, a need)?: 
 Wanting to reduce carbon emissions by using alternative forms of transportation.
-1.B.3 Purpose/Values/Mission: 
+
+## 1.B.3 Purpose/Values/Mission: 
 Purpose: To provide an easy to use, ridesharing model using e-bikes. This will allow for easy transportation around the city without the need of a personal vehicle
 Value(s): Eco-friendly, Diversity, Innovation, Communication
 Mission: Accessible eco-friendly mobility
-1.B.4 Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
+
+## 1.B.4 Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
 Which specific transportation needs are we aiming to address?
 How can we ensure customer safety and reliability?
 What sets us apart from other eco-friendly modes of transportation?
