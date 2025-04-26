@@ -272,7 +272,7 @@ Our only fear as a company is missing out on an opportunity to grow.
 5. Customer Service
 6. Quality
 
-**## 3. Ethics Policy**
+## 3. Ethics Policy
 
 ## 3.A. Core Items
 1. Our services are open to all people without exception.   
