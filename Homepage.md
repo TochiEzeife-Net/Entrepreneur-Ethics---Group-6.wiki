@@ -160,7 +160,7 @@ They are the ones who need to fund infrastructure, education, signage, and other
 company, this objective should not risk city officials’ privacy or rights. The city officials’ interests regarding this 
 objective include ensuring road safety, which should not conflict with other stakeholders’ interests.
 
-Ethical Safeguards: 
+## Ethical Safeguards: 
 Effective budgeting will be essential to safeguarding this objective from potential financial risks, which are the highest of the ethical risks we have considered. City officials will likely have a limit on how much they are willing to spend on e-bike safety regulations, and this budget may vary by city. As a result, the company will need to prioritize which actions are most important to them when it comes to road safety. The company will need to communicate with city officials to ensure that both stakeholders’ priorities are being met.
 
 ## 1.C.3.1 OKR 3 Objective and Key Result
