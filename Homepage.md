@@ -25,7 +25,7 @@ Purpose: To provide an easy to use, ridesharing model using e-bikes. This will a
 Value(s): Eco-friendly, Diversity, Innovation, Communication
 Mission: Accessible eco-friendly mobility
 
-## 1.B.4 Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
+## 1.B.4 Key Questions: 
 Which specific transportation needs are we aiming to address?
 How can we ensure customer safety and reliability?
 What sets us apart from other eco-friendly modes of transportation?
